@@ -5,9 +5,21 @@ from sklearn.ensemble import IsolationForest
 from sklearn.neighbors import LocalOutlierFactor
 import matplotlib.pyplot as plt
 import seaborn as sns
+from system_documentation import show_documentation
 
 # === PAGE CONFIG ===
 st.set_page_config(page_title="AI Risk Intelligence Dashboard", layout="wide")
+
+st.sidebar.header("Navigation")
+
+page = st.sidebar.radio(
+    "Go to",
+    ["Risk Dashboard", "System Documentation"]
+)
+
+if page == "System Documentation":
+    show_documentation()
+    st.stop()
 
 # === HEADER ===
 st.title("📊 AI-Powered Business Risk Intelligencejob Dashboard (2025)")
