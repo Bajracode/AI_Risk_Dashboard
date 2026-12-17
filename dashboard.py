@@ -7,10 +7,10 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # === PAGE CONFIG ===
-st.set_page_config(page_title="AI Risk Intelligencjuje Dashboard", layout="wide")
+st.set_page_config(page_title="AI Risk Intelligence Dashboard", layout="wide")
 
 # === HEADER ===
-st.title("📊 AI-Powered Business Risk Intelligence Dashboard (2025)")
+st.title("📊 AI-Powered Business Risk Intelligencejob Dashboard (2025)")
 st.markdown(
     """
 Welcome to the **AI-Powered Business Risk Intelligence Dashboard**.  
