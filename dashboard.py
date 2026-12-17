@@ -22,7 +22,7 @@ if page == "System Documentation":
     st.stop()
 
 # === HEADER ===
-st.title("📊 AI-Powered Business Risk Intelligencejob Dashboard (2025)")
+st.title("📊 AI-Powered Business Risk Intelligence Dashboard (2025)")
 st.markdown(
     """
 Welcome to the **AI-Powered Business Risk Intelligence Dashboard**.  
